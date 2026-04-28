@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category — Timeless Elegance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<header class="navbar" id="navbar">
+  <h1 class="logo">Timeless <span>Elegance</span></h1>
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="Products.html">Products</a>
+    <a href="Category.html" class="active">Category</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="comparison.html">Comparison</a>
+  </nav>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-content">
+    <span class="eyebrow">Browse by Brand &amp; Type</span>
+    <h1>Categories</h1>
+  </div>
+</div>
+
+<!-- ══ CATEGORY FILTER ══ -->
+<section style="padding:5rem 5% 0; background:var(--dark2);">
+  <div class="section-header">
+    <span class="eyebrow">Filter</span>
+    <h2>Shop by Category</h2>
+    <p>Discover jewellery by brand, then refine by type</p>
+    <div class="gold-line"></div>
+  </div>
+
+  <div style="text-align:center;margin-bottom:0.8rem;">
+    <span style="font-size:0.6rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);">Type</span>
+  </div>
+  <div class="filter-bar" id="categoryFilter" style="margin-bottom:3rem;">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="original">Original</button>
+    <button class="filter-btn" data-category="semi">Semi Precious</button>
+    <button class="filter-btn" data-category="artificial">Artificial</button>
+  </div>
+</section>
+
+<!-- ══ BRAND SECTIONS ══ -->
+<div style="background:var(--dark2);padding:0 5% 6rem;">
+
+  <!-- Aurea -->
+  <div style="margin-bottom:5rem;">
+    <div style="display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(201,168,76,0.15);">
+      <div style="font-size:2rem;">💍</div>
+      <div>
+        <h2 style="font-family:var(--font-serif);font-size:1.8rem;font-weight:300;color:var(--gold);">Aurea</h2>
+        <p style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);">Gold-plated luxury lines</p>
+      </div>
+    </div>
+    <div class="product-grid" id="aureaGrid">
+      <div class="card fade-in" data-category="original">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy_SW7r9xjb8PPd_RL3OARxah2X6Df0pRlvw&s" alt="Diamond Ring"></div>
+        <div class="card-content">
+          <span class="tag">Original</span>
+          <h3>Diamond Ring</h3>
+          <p>Cubic zirconia set in rhodium-plated band.</p>
+          <div class="price">PKR 4,500</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="semi">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4DVFQegpUas_oq-2O4NRjgwHLV_dtQGeoIg&s" alt="Amethyst Ring"></div>
+        <div class="card-content">
+          <span class="tag semi">Semi Precious</span>
+          <h3>Amethyst Ring</h3>
+          <p>Semi-precious amethyst in gold filigree band.</p>
+          <div class="price">PKR 5,600</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="artificial">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfPC4aSi-XLxxpuRmLEz0JOSlrzaBFlk88cA&s" alt="Gold Ring Artificial"></div>
+        <div class="card-content">
+          <span class="tag artificial">Artificial</span>
+          <h3>Aurea Gold Band</h3>
+          <p>Gold-plated alloy band with micro-pavé finish.</p>
+          <div class="price">PKR 1,600</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Crystal Line -->
+  <div style="margin-bottom:5rem;">
+    <div style="display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(201,168,76,0.15);">
+      <div style="font-size:2rem;">🔮</div>
+      <div>
+        <h2 style="font-family:var(--font-serif);font-size:1.8rem;font-weight:300;color:var(--gold);">Crystal Line</h2>
+        <p style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);">Gemstone-inspired pieces</p>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="card fade-in" data-category="original">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-9kSGbuFvEV5JVZltHZKMCmfKO2G4dJqvIg&s" alt="Layered Necklace"></div>
+        <div class="card-content">
+          <span class="tag">Original</span>
+          <h3>Crystal Layered Necklace</h3>
+          <p>Swarovski-inspired crystal on 18K gold chain.</p>
+          <div class="price">PKR 6,200</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="semi">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHhSFLC2rWJGVeS7zbPZYLTcyB87XfJf5f3Q&s" alt="Pearl Earrings"></div>
+        <div class="card-content">
+          <span class="tag semi">Semi Precious</span>
+          <h3>Pearl Drop Earrings</h3>
+          <p>Faux-pearl drops in gold-tone alloy.</p>
+          <div class="price">PKR 1,800</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="artificial">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9CcP5FNLApx_Aji25h6FufQCH22qZKzGqjg&s" alt="Stud Earrings"></div>
+        <div class="card-content">
+          <span class="tag artificial">Artificial</span>
+          <h3>Crystal Stud Earrings</h3>
+          <p>Austrian crystal studs in silver-plated setting.</p>
+          <div class="price">PKR 950</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nova -->
+  <div style="margin-bottom:5rem;">
+    <div style="display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(201,168,76,0.15);">
+      <div style="font-size:2rem;">🌟</div>
+      <div>
+        <h2 style="font-family:var(--font-serif);font-size:1.8rem;font-weight:300;color:var(--gold);">Nova</h2>
+        <p style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);">Contemporary fashion jewellery</p>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="card fade-in" data-category="original">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhMNdAVf3GFYbzRymNxF0dd1gBvNZqpd8arA&s" alt="Drop Earrings"></div>
+        <div class="card-content">
+          <span class="tag">Original</span>
+          <h3>Nova Drop Earrings</h3>
+          <p>Teardrop design with oxidized gold finish.</p>
+          <div class="price">PKR 2,600</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="semi">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9UF0hPBlJZ3QOXtbbOmL1ba7agdtxqXZZuw&s" alt="Silver Bracelet"></div>
+        <div class="card-content">
+          <span class="tag semi">Semi Precious</span>
+          <h3>Moonstone Bracelet</h3>
+          <p>Sterling silver with natural moonstone.</p>
+          <div class="price">PKR 3,400</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="artificial">
+        <div class="card-img-wrap"><img src="https://www.pakstyle.pk/cdn/shop/files/gold-plated-heart-charm-bracelet-18366_1.webp?v=1761130039&width=1100" alt="Charm Bracelet"></div>
+        <div class="card-content">
+          <span class="tag artificial">Artificial</span>
+          <h3>Nova Charm Bracelet</h3>
+          <p>Gold-plated heart charm bracelet.</p>
+          <div class="price">PKR 1,200</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bridal Couture -->
+  <div>
+    <div style="display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(201,168,76,0.15);">
+      <div style="font-size:2rem;">👑</div>
+      <div>
+        <h2 style="font-family:var(--font-serif);font-size:1.8rem;font-weight:300;color:var(--gold);">Bridal Couture</h2>
+        <p style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);">Wedding &amp; occasion jewellery</p>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="card fade-in" data-category="original">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7zT5msKmi8HGn3rW6uX8L7TF2ISXJKG75NA&s" alt="Bridal Necklace"></div>
+        <div class="card-content">
+          <span class="tag">Original</span>
+          <h3>Bridal Layered Necklace</h3>
+          <p>Multi-strand with champagne stone accents.</p>
+          <div class="price">PKR 9,200</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="semi">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRetr0eoj5pEnfoRdUmGzdK4rB75F9M0YaaYQ&s" alt="Kundan Set"></div>
+        <div class="card-content">
+          <span class="tag semi">Semi Precious</span>
+          <h3>Kundan Bridal Set</h3>
+          <p>Jadau kundan necklace, earrings &amp; tikka set.</p>
+          <div class="price">PKR 12,800</div>
+        </div>
+      </div>
+      <div class="card fade-in" data-category="artificial">
+        <div class="card-img-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd3U-uoMHEzpcwpca5UCr41ntGMSuok3UjmQ&s" alt="Bangle Set"></div>
+        <div class="card-content">
+          <span class="tag artificial">Artificial</span>
+          <h3>Bridal Bangle Set</h3>
+          <p>6 gold-toned bangles with Meena enamel work.</p>
+          <div class="price">PKR 3,900</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══ COMPARISON SECTION ══ -->
+<section class="comparison-section">
+  <div class="section-header">
+    <span class="eyebrow">Compare</span>
+    <h2>Original vs Semi Precious vs Artificial</h2>
+    <p>Same design — different material. Here's how they differ.</p>
+    <div class="gold-line"></div>
+  </div>
+
+  <!-- Comparison 1: Rings -->
+  <div style="margin-bottom:5rem;">
+    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:300;color:var(--gold-light);text-align:center;margin-bottom:2rem;letter-spacing:2px;">Ring Comparison</h3>
+    <div style="display:grid;grid-template-columns:1fr 50px 1fr 50px 1fr;gap:0;max-width:1000px;margin:0 auto;align-items:stretch;">
+      <div class="compare-card">
+        <span class="compare-tag">Original</span>
+        <h3>Aurea Diamond Ring</h3>
+        <img class="compare-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy_SW7r9xjb8PPd_RL3OARxah2X6Df0pRlvw&s" alt="Original Ring">
+        <ul class="compare-features">
+          <li>Stone <span>Cubic Zirconia</span></li>
+          <li>Metal <span>Rhodium-plated</span></li>
+          <li>Longevity <span>3–5 years</span></li>
+          <li>Price <span>PKR 4,500</span></li>
+          <li>Skin Safe <span>✓ Hypoallergenic</span></li>
+        </ul>
+      </div>
+      <div class="compare-vs">vs</div>
+      <div class="compare-card featured">
+        <span class="compare-tag semi">Semi Precious</span>
+        <h3>Amethyst Ring</h3>
+        <img class="compare-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4DVFQegpUas_oq-2O4NRjgwHLV_dtQGeoIg&s" alt="Semi Precious Ring">
+        <ul class="compare-features">
+          <li>Stone <span>Natural Amethyst</span></li>
+          <li>Metal <span>Gold-plated silver</span></li>
+          <li>Longevity <span>5–10 years</span></li>
+          <li>Price <span>PKR 5,600</span></li>
+          <li>Skin Safe <span>✓ Hypoallergenic</span></li>
+        </ul>
+      </div>
+      <div class="compare-vs">vs</div>
+      <div class="compare-card">
+        <span class="compare-tag artificial">Artificial</span>
+        <h3>Gold Band Ring</h3>
+        <img class="compare-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfPC4aSi-XLxxpuRmLEz0JOSlrzaBFlk88cA&s" alt="Artificial Ring">
+        <ul class="compare-features">
+          <li>Stone <span>Acrylic/Glass</span></li>
+          <li>Metal <span>Zinc alloy plated</span></li>
+          <li>Longevity <span>1–2 years</span></li>
+          <li>Price <span>PKR 1,600</span></li>
+          <li>Skin Safe <span>⚠ Test first</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comparison 2: Earrings -->
+  <div>
+    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:300;color:var(--gold-light);text-align:center;margin-bottom:2rem;letter-spacing:2px;">Earring Comparison</h3>
+    <div style="display:grid;grid-template-columns:1fr 50px 1fr;gap:0;max-width:680px;margin:0 auto;align-items:stretch;">
+      <div class="compare-card">
+        <span class="compare-tag semi">Semi Precious</span>
+        <h3>Pearl Drop Earrings</h3>
+        <img class="compare-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHhSFLC2rWJGVeS7zbPZYLTcyB87XfJf5f3Q&s" alt="Pearl Earrings">
+        <ul class="compare-features">
+          <li>Material <span>Faux Pearl</span></li>
+          <li>Setting <span>Gold-tone alloy</span></li>
+          <li>Weight <span>Light (2g)</span></li>
+          <li>Price <span>PKR 1,800</span></li>
+        </ul>
+      </div>
+      <div class="compare-vs">vs</div>
+      <div class="compare-card">
+        <span class="compare-tag artificial">Artificial</span>
+        <h3>Crystal Stud Earrings</h3>
+        <img class="compare-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9CcP5FNLApx_Aji25h6FufQCH22qZKzGqjg&s" alt="Stud Earrings">
+        <ul class="compare-features">
+          <li>Material <span>Austrian Crystal</span></li>
+          <li>Setting <span>Silver-plated</span></li>
+          <li>Weight <span>Very Light (1g)</span></li>
+          <li>Price <span>PKR 950</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Timeless Elegance</h3>
+      <p>Premium imitation jewellery crafted with passion and precision. Your destination for elegance in Karachi, Pakistan.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="Products.html">Products</a>
+      <a href="Category.html">Category</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="About.html">About Us</a>
+      <a href="Contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="#">Karachi, Pakistan</a>
+      <a href="tel:+92123456789">+92 123 456789</a>
+      <a href="mailto:info@timelesselegance.com">info@timelesselegance.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Timeless Elegance. All rights reserved.</p>
+    <p>Crafted with ♥ in Karachi</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.querySelectorAll('#categoryFilter .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#categoryFilter .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.category;
+      document.querySelectorAll('.product-grid .card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.category === cat) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — Timeless Elegance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<header class="navbar" id="navbar">
+  <h1 class="logo">Timeless <span>Elegance</span></h1>
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="Products.html" class="active">Products</a>
+    <a href="Category.html">Category</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="comparison.html">Comparison</a>
+  </nav>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-content">
+    <span class="eyebrow">Our Collection</span>
+    <h1>All Products</h1>
+  </div>
+</div>
+
+<!-- ══ BRAND FILTER ══ -->
+<section style="padding:4rem 5% 0; background:var(--dark2);">
+  <div class="section-header">
+    <span class="eyebrow">Filter by Brand &amp; Type</span>
+    <h2>Shop Our Collection</h2>
+    <div class="gold-line"></div>
+  </div>
+
+  <div style="margin-bottom:1rem; text-align:center;">
+    <p style="font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Brand</p>
+    <div class="filter-bar" id="brandFilter">
+      <button class="filter-btn active" data-brand="all">All Brands</button>
+      <button class="filter-btn" data-brand="aurea">Aurea</button>
+      <button class="filter-btn" data-brand="crystal">Crystal Line</button>
+      <button class="filter-btn" data-brand="nova">Nova</button>
+      <button class="filter-btn" data-brand="bridal">Bridal Couture</button>
+    </div>
+  </div>
+  <div style="text-align:center;padding-bottom:3rem;">
+    <p style="font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Type</p>
+    <div class="filter-bar" id="typeFilter">
+      <button class="filter-btn active" data-type="all">All Types</button>
+      <button class="filter-btn" data-type="original">Original</button>
+      <button class="filter-btn" data-type="semi">Semi Precious</button>
+      <button class="filter-btn" data-type="artificial">Artificial</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRODUCT GRID ══ -->
+<section style="padding:3rem 5% 8rem; background:var(--dark2);">
+  <div class="product-grid" id="productGrid">
+
+    <!-- AUREA — Original -->
+    <div class="card fade-in" data-brand="aurea" data-type="original">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy_SW7r9xjb8PPd_RL3OARxah2X6Df0pRlvw&s" alt="Elegant Diamond Ring">
+      </div>
+      <div class="card-content">
+        <span class="tag">Original</span>
+        <h3>Elegant Diamond Ring</h3>
+        <p>Hand-set cubic zirconia stones in a rhodium-plated sterling base. Resistant to tarnish. Comes in sizes 5–10.</p>
+        <div class="brand">Aurea Collection</div>
+        <div class="price">PKR 4,500</div>
+      </div>
+    </div>
+
+    <!-- AUREA — Original -->
+    <div class="card fade-in" data-brand="aurea" data-type="original">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfPC4aSi-XLxxpuRmLEz0JOSlrzaBFlk88cA&s" alt="Gold Ring">
+      </div>
+      <div class="card-content">
+        <span class="tag">Original</span>
+        <h3>Aurea Gold Band Ring</h3>
+        <p>18K gold-plated band with micro-pavé finish. Hypoallergenic and suitable for sensitive skin.</p>
+        <div class="brand">Aurea Collection</div>
+        <div class="price">PKR 3,800</div>
+      </div>
+    </div>
+
+    <!-- CRYSTAL — Semi Precious -->
+    <div class="card fade-in" data-brand="crystal" data-type="semi">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHhSFLC2rWJGVeS7zbPZYLTcyB87XfJf5f3Q&s" alt="Pearl Earrings">
+      </div>
+      <div class="card-content">
+        <span class="tag semi">Semi Precious</span>
+        <h3>Pearl Drop Earrings</h3>
+        <p>Lustrous South-Sea inspired faux pearls in gold-tone alloy setting. Lightweight for all-day wear.</p>
+        <div class="brand">Crystal Line</div>
+        <div class="price">PKR 1,800</div>
+      </div>
+    </div>
+
+    <!-- CRYSTAL — Artificial -->
+    <div class="card fade-in" data-brand="crystal" data-type="artificial">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9CcP5FNLApx_Aji25h6FufQCH22qZKzGqjg&s" alt="Stud Earrings">
+      </div>
+      <div class="card-content">
+        <span class="tag artificial">Artificial</span>
+        <h3>Crystal Stud Earrings</h3>
+        <p>Austrian crystal studs in silver-plated push-back setting. Simple, versatile, and stunning for everyday wear.</p>
+        <div class="brand">Crystal Line</div>
+        <div class="price">PKR 950</div>
+      </div>
+    </div>
+
+    <!-- BRIDAL — Semi Precious -->
+    <div class="card fade-in" data-brand="bridal" data-type="semi">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRetr0eoj5pEnfoRdUmGzdK4rB75F9M0YaaYQ&s" alt="Bridal Necklace">
+      </div>
+      <div class="card-content">
+        <span class="tag semi">Semi Precious</span>
+        <h3>Bridal Necklace Set</h3>
+        <p>Kundan-style bridal necklace with jadau detailing, matching earrings, and maang tikka. Ideal for weddings &amp; engagements.</p>
+        <div class="brand">Bridal Couture</div>
+        <div class="price">PKR 12,800</div>
+      </div>
+    </div>
+
+    <!-- BRIDAL — Original -->
+    <div class="card fade-in" data-brand="bridal" data-type="original">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7zT5msKmi8HGn3rW6uX8L7TF2ISXJKG75NA&s" alt="Stylish Necklace">
+      </div>
+      <div class="card-content">
+        <span class="tag">Original</span>
+        <h3>Bridal Layered Necklace</h3>
+        <p>Multi-strand layered necklace with champagne stone accents. Includes adjustable clasp and matching studs.</p>
+        <div class="brand">Bridal Couture</div>
+        <div class="price">PKR 9,200</div>
+      </div>
+    </div>
+
+    <!-- NOVA — Artificial -->
+    <div class="card fade-in" data-brand="nova" data-type="artificial">
+      <div class="card-img-wrap">
+        <img src="https://www.pakstyle.pk/cdn/shop/files/gold-plated-heart-charm-bracelet-18366_1.webp?v=1761130039&width=1100" alt="Charm Bracelet">
+      </div>
+      <div class="card-content">
+        <span class="tag artificial">Artificial</span>
+        <h3>Nova Charm Bracelet</h3>
+        <p>Gold-plated heart charm bracelet with lobster clasp. Trendy layering piece — wear solo or stack freely.</p>
+        <div class="brand">Nova</div>
+        <div class="price">PKR 1,200</div>
+      </div>
+    </div>
+
+    <!-- NOVA — Semi Precious -->
+    <div class="card fade-in" data-brand="nova" data-type="semi">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9UF0hPBlJZ3QOXtbbOmL1ba7agdtxqXZZuw&s" alt="Silver Bracelet">
+      </div>
+      <div class="card-content">
+        <span class="tag semi">Semi Precious</span>
+        <h3>Nova Moonstone Bracelet</h3>
+        <p>925 sterling silver with natural moonstone cabochons. Minimalist design meets natural beauty.</p>
+        <div class="brand">Nova</div>
+        <div class="price">PKR 3,400</div>
+      </div>
+    </div>
+
+    <!-- AUREA — Semi Precious -->
+    <div class="card fade-in" data-brand="aurea" data-type="semi">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4DVFQegpUas_oq-2O4NRjgwHLV_dtQGeoIg&s" alt="Designer Ring">
+      </div>
+      <div class="card-content">
+        <span class="tag semi">Semi Precious</span>
+        <h3>Aurea Amethyst Ring</h3>
+        <p>Semi-precious amethyst set in gold-plated filigree band. One-of-a-kind artisan design from the Aurea Exclusive line.</p>
+        <div class="brand">Aurea Collection</div>
+        <div class="price">PKR 5,600</div>
+      </div>
+    </div>
+
+    <!-- CRYSTAL — Original -->
+    <div class="card fade-in" data-brand="crystal" data-type="original">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-9kSGbuFvEV5JVZltHZKMCmfKO2G4dJqvIg&s" alt="Layered Necklace">
+      </div>
+      <div class="card-content">
+        <span class="tag">Original</span>
+        <h3>Crystal Layered Necklace</h3>
+        <p>Multi-layer Swarovski-inspired crystal necklace on 18K gold chain. Makes a bold statement at parties.</p>
+        <div class="brand">Crystal Line</div>
+        <div class="price">PKR 6,200</div>
+      </div>
+    </div>
+
+    <!-- NOVA — Original -->
+    <div class="card fade-in" data-brand="nova" data-type="original">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhMNdAVf3GFYbzRymNxF0dd1gBvNZqpd8arA&s" alt="Drop Earrings">
+      </div>
+      <div class="card-content">
+        <span class="tag">Original</span>
+        <h3>Nova Drop Earrings</h3>
+        <p>Elegant teardrop design with hand-set stones. Oxidized gold finish gives a luxe antique feel.</p>
+        <div class="brand">Nova</div>
+        <div class="price">PKR 2,600</div>
+      </div>
+    </div>
+
+    <!-- BRIDAL — Artificial -->
+    <div class="card fade-in" data-brand="bridal" data-type="artificial">
+      <div class="card-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd3U-uoMHEzpcwpca5UCr41ntGMSuok3UjmQ&s" alt="Luxury Bracelet">
+      </div>
+      <div class="card-content">
+        <span class="tag artificial">Artificial</span>
+        <h3>Bridal Bangle Set</h3>
+        <p>Set of 6 gold-toned bangles with Meena enamel work. Lightweight and adjustable for most wrist sizes.</p>
+        <div class="brand">Bridal Couture</div>
+        <div class="price">PKR 3,900</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- No results message -->
+  <p id="noResults" style="display:none;text-align:center;color:var(--text-muted);font-size:0.85rem;padding:4rem 0;letter-spacing:2px;">No products found for this filter combination.</p>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Timeless Elegance</h3>
+      <p>Premium imitation jewellery crafted with passion and precision. Your destination for elegance in Karachi, Pakistan.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="Products.html">Products</a>
+      <a href="Category.html">Category</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="About.html">About Us</a>
+      <a href="Contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="#">Karachi, Pakistan</a>
+      <a href="tel:+92123456789">+92 123 456789</a>
+      <a href="mailto:info@timelesselegance.com">info@timelesselegance.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Timeless Elegance. All rights reserved.</p>
+    <p>Crafted with ♥ in Karachi</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Brand + Type dual filter
+  let activeBrand = 'all', activeType = 'all';
+
+  document.querySelectorAll('#brandFilter .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#brandFilter .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeBrand = btn.dataset.brand;
+      applyFilters();
+    });
+  });
+
+  document.querySelectorAll('#typeFilter .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#typeFilter .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeType = btn.dataset.type;
+      applyFilters();
+    });
+  });
+
+  function applyFilters() {
+    const cards = document.querySelectorAll('#productGrid .card');
+    let visible = 0;
+    cards.forEach(card => {
+      const brandMatch = activeBrand === 'all' || card.dataset.brand === activeBrand;
+      const typeMatch  = activeType  === 'all' || card.dataset.type  === activeType;
+      if (brandMatch && typeMatch) {
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    document.getElementById('noResults').style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  // URL param auto-filter
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('brand')) {
+    const btn = document.querySelector(`#brandFilter [data-brand="${params.get('brand')}"]`);
+    if (btn) { btn.click(); }
+  }
+</script>
+</body>
+</html>

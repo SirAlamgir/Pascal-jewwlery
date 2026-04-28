@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback — Timeless Elegance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<header class="navbar" id="navbar">
+  <h1 class="logo">Timeless <span>Elegance</span></h1>
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="Products.html">Products</a>
+    <a href="Category.html">Category</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+    <a href="feedback.html" class="active">Feedback</a>
+  </nav>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-content">
+    <span class="eyebrow">Your Voice Matters</span>
+    <h1>Feedback</h1>
+  </div>
+</div>
+
+<!-- ══ FEEDBACK SECTION ══ -->
+<section style="padding:6rem 5% 8rem;background:var(--black);">
+  <div style="max-width:680px;margin:0 auto;">
+
+    <div class="section-header" style="text-align:left;">
+      <span class="eyebrow">Share Your Experience</span>
+      <h2 style="font-family:var(--font-serif);font-size:2.5rem;font-weight:300;color:var(--ivory);">We Value Your <em style="color:var(--gold);font-style:italic;">Feedback</em></h2>
+      <p>Tell us about your experience with Timeless Elegance — your thoughts help us grow.</p>
+      <div class="gold-line" style="margin:1.5rem 0 0;"></div>
+    </div>
+
+    <div class="feedback-brand-note" style="margin:2.5rem 0;">
+      At Timeless Elegance, we believe that every piece of jewellery tells a story of beauty, grace, and individuality. Our mission is to provide you with exquisite designs that reflect timeless charm and modern sophistication. Your feedback is incredibly valuable — it helps us improve our craftsmanship and continue delivering the elegance you deserve.
+    </div>
+
+    <form class="feedback-form" id="feedbackForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+
+      <div>
+        <p style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;">Your Rating</p>
+        <div class="star-rating" id="starRating">
+          <input type="radio" id="star5" name="rating" value="5">
+          <label for="star5" title="5 stars">★</label>
+          <input type="radio" id="star4" name="rating" value="4">
+          <label for="star4" title="4 stars">★</label>
+          <input type="radio" id="star3" name="rating" value="3">
+          <label for="star3" title="3 stars">★</label>
+          <input type="radio" id="star2" name="rating" value="2">
+          <label for="star2" title="2 stars">★</label>
+          <input type="radio" id="star1" name="rating" value="1">
+          <label for="star1" title="1 star">★</label>
+        </div>
+      </div>
+
+      <select required>
+        <option value="">Which collection did you purchase from?</option>
+        <option>Aurea Collection</option>
+        <option>Crystal Line</option>
+        <option>Nova</option>
+        <option>Bridal Couture</option>
+        <option>Multiple Collections</option>
+      </select>
+
+      <textarea placeholder="Write your feedback here..." rows="6" required></textarea>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+    <p id="feedbackMessage"></p>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section style="padding:5rem 5%;background:var(--dark2);border-top:1px solid rgba(201,168,76,0.12);">
+  <div class="section-header">
+    <span class="eyebrow">What Clients Say</span>
+    <h2>Testimonials</h2>
+    <div class="gold-line"></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:2rem;max-width:900px;margin:0 auto;">
+    <div style="background:var(--dark3);border:1px solid rgba(201,168,76,0.12);padding:2rem;">
+      <p style="font-family:var(--font-serif);font-size:1.1rem;color:var(--ivory2);font-style:italic;margin-bottom:1.5rem;">"The bridal set I ordered was absolutely stunning. Every guest at my wedding complimented it!"</p>
+      <div style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);">— Sana M., Karachi</div>
+      <div style="color:var(--gold);margin-top:0.5rem;">★★★★★</div>
+    </div>
+    <div style="background:var(--dark3);border:1px solid rgba(201,168,76,0.12);padding:2rem;">
+      <p style="font-family:var(--font-serif);font-size:1.1rem;color:var(--ivory2);font-style:italic;margin-bottom:1.5rem;">"High quality pieces at very reasonable prices. The packaging is also beautiful — feels truly luxurious."</p>
+      <div style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);">— Ayesha R., Lahore</div>
+      <div style="color:var(--gold);margin-top:0.5rem;">★★★★★</div>
+    </div>
+    <div style="background:var(--dark3);border:1px solid rgba(201,168,76,0.12);padding:2rem;">
+      <p style="font-family:var(--font-serif);font-size:1.1rem;color:var(--ivory2);font-style:italic;margin-bottom:1.5rem;">"I've been shopping here for 3 years. Their Crystal Line earrings are my everyday staple — never tarnishes!"</p>
+      <div style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);">— Zara K., Islamabad</div>
+      <div style="color:var(--gold);margin-top:0.5rem;">★★★★★</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Timeless Elegance</h3>
+      <p>Premium imitation jewellery crafted with passion and precision. Your destination for elegance in Karachi, Pakistan.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="Products.html">Products</a>
+      <a href="Category.html">Category</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="About.html">About Us</a>
+      <a href="Contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="#">Karachi, Pakistan</a>
+      <a href="tel:+92123456789">+92 123 456789</a>
+      <a href="mailto:info@timelesselegance.com">info@timelesselegance.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Timeless Elegance. All rights reserved.</p>
+    <p>Crafted with ♥ in Karachi</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

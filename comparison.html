@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jewellery Comparison — Aurea Jewels</title>
+ <link rel="stylesheet" href="cop.css">
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <h1 class="logo">Timeless <span>Elegance</span></h1>
+  <nav id="navMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="Products.html">Products</a>
+    <a href="Category.html">Category</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="comparison.html">Comparison</a>
+  </nav>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-crown">♛</div>
+    <h1>Jewellery Comparison</h1>
+    <p>Select up to 3 pieces to compare side by side</p>
+    <div class="gold-bar"></div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="inner">
+    <div class="filter-bar" id="fb"></div>
+    <div class="grid" id="grid"></div>
+    <div class="gold-divider"></div>
+    <p class="sec-title">Comparison Table</p>
+    <p class="sec-sub" id="hint">Select 2 or 3 pieces above to begin comparing</p>
+    <div class="tbl-wrap" id="tblWrap"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Timeless Elegance</h3>
+      <p>Premium imitation jewellery crafted with passion and precision. Your destination for elegance in Karachi, Pakistan.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="Products.html">Products</a>
+      <a href="Category.html">Category</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="About.html">About Us</a>
+      <a href="Contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="#">Karachi, Pakistan</a>
+      <a href="tel:+92123456789">+92 123 456789</a>
+      <a href="mailto:info@timelesselegance.com">info@timelesselegance.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Timeless Elegance. All rights reserved.</p>
+    <p>Crafted with ♥ in Karachi</p>
+  </div>
+</footer>
+
+</div>
+
+<script>
+const P=[
+  {id:1,name:'Diamond Solitaire Ring',brand:'Aurea',type:'original',cat:'ring',e:'💍',price:4500,stone:'Cubic Zirconia',metal:'Rhodium-plated',long:5,wt:'3g',occ:'Formal/Daily',skin:'Hypoallergenic',shine:90,dur:80,val:70,desc:'Rhodium-plated band mein hand-set cubic zirconia. Tarnish-resistant aur har mauqe ke liye.'},
+  {id:2,name:'Amethyst Statement Ring',brand:'Aurea',type:'semi',cat:'ring',e:'💜',price:5600,stone:'Natural Amethyst',metal:'Gold-plated silver',long:8,wt:'4g',occ:'Party/Formal',skin:'Hypoallergenic',shine:85,dur:85,val:80,desc:'Natural amethyst patthar gold-plated filigree band mein set. Unique artisan design.'},
+  {id:3,name:'Gold Alloy Ring',brand:'Aurea',type:'artificial',cat:'ring',e:'🔆',price:1600,stone:'Acrylic/Glass',metal:'Zinc alloy plated',long:2,wt:'5g',occ:'Daily/Casual',skin:'Test first',shine:75,dur:55,val:95,desc:'Budget-friendly gold-tone alloy ring. Micro-pavé finish, everyday wear ke liye.'},
+  {id:4,name:'Kundan Bridal Set',brand:'Bridal Couture',type:'semi',cat:'necklace',e:'👑',price:12800,stone:'Jadau Kundan',metal:'Gold-plated brass',long:7,wt:'120g',occ:'Wedding/Bridal',skin:'Sensitive avoid',shine:95,dur:75,val:85,desc:'Kundan jadau necklace, earrings aur maang tikka set. Shadi ke liye ideal.'},
+  {id:5,name:'Crystal Layered Necklace',brand:'Crystal Line',type:'original',cat:'necklace',e:'✨',price:6200,stone:'Swarovski-inspired',metal:'18K gold chain',long:5,wt:'35g',occ:'Party/Formal',skin:'Hypoallergenic',shine:92,dur:78,val:72,desc:'Multi-layer crystal necklace. Party mein bold statement ke liye perfect.'},
+  {id:6,name:'Pearl Drop Earrings',brand:'Crystal Line',type:'semi',cat:'earring',e:'🌸',price:1800,stone:'Faux Pearl',metal:'Gold-tone alloy',long:5,wt:'2g',occ:'Daily/Office',skin:'Hypoallergenic',shine:80,dur:80,val:88,desc:'South-Sea inspired faux pearl drops. Halke aur din bhar pehanne ke liye aaram-deh.'},
+  {id:7,name:'Crystal Stud Earrings',brand:'Crystal Line',type:'artificial',cat:'earring',e:'💎',price:950,stone:'Austrian Crystal',metal:'Silver-plated',long:2,wt:'1g',occ:'Daily/Casual',skin:'Test first',shine:78,dur:60,val:97,desc:'Austrian crystal studs. Simple, versatile aur sab se sasti option.'},
+  {id:8,name:'Nova Drop Earrings',brand:'Nova',type:'original',cat:'earring',e:'🫧',price:2600,stone:'Teardrop stone',metal:'Oxidized gold',long:4,wt:'3g',occ:'Party/Evening',skin:'Hypoallergenic',shine:82,dur:72,val:78,desc:'Teardrop design mein hand-set stones. Oxidized gold finish antique feel deta hai.'},
+  {id:9,name:'Moonstone Bracelet',brand:'Nova',type:'semi',cat:'bracelet',e:'🌙',price:3400,stone:'Natural Moonstone',metal:'925 Sterling Silver',long:10,wt:'8g',occ:'Daily/Formal',skin:'Hypoallergenic',shine:83,dur:90,val:82,desc:'Natural moonstone cabochons 925 silver mein. Minimalist design meets natural beauty.'},
+  {id:10,name:'Heart Charm Bracelet',brand:'Nova',type:'artificial',cat:'bracelet',e:'❤️',price:1200,stone:'None / Enamel',metal:'Gold-plated alloy',long:1,wt:'6g',occ:'Casual/Gifting',skin:'Test first',shine:72,dur:50,val:96,desc:'Heart charm bracelet. Trend-forward layering piece — solo ya stack mein pehno.'},
+  {id:11,name:'Bridal Layered Necklace',brand:'Bridal Couture',type:'original',cat:'necklace',e:'🏵️',price:9200,stone:'Champagne stones',metal:'Gold-plated brass',long:5,wt:'90g',occ:'Wedding/Formal',skin:'Hypoallergenic',shine:90,dur:75,val:74,desc:'Multi-strand layered necklace with champagne stone accents. Matching studs included.'},
+  {id:12,name:'Bridal Bangle Set',brand:'Bridal Couture',type:'artificial',cat:'bracelet',e:'🟡',price:3900,stone:'Meena Enamel',metal:'Gold-toned alloy',long:2,wt:'60g',occ:'Wedding/Party',skin:'Test first',shine:80,dur:55,val:90,desc:'6 gold-tone bangles with Meena enamel work. Halke aur adjustable.'},
+];
+
+const FILTERS=[
+  {k:'all',l:'All'},{k:'original',l:'Original'},{k:'semi',l:'Semi Precious'},
+  {k:'artificial',l:'Artificial'},{k:'ring',l:'Rings'},{k:'necklace',l:'Necklaces'},
+  {k:'earring',l:'Earrings'},{k:'bracelet',l:'Bracelets'}
+];
+
+let af='all', sel=[];
+
+function bCls(t){return t==='original'?'b-orig':t==='semi'?'b-semi':'b-art'}
+function bLbl(t){return t==='original'?'Original':t==='semi'?'Semi Precious':'Artificial'}
+function pStr(p){return 'PKR '+p.toLocaleString()}
+
+function renderFB(){
+  document.getElementById('fb').innerHTML=FILTERS.map(f=>
+    `<button class="fb${af===f.k?' act':''}" data-k="${f.k}">${f.l}</button>`
+  ).join('');
+}
+
+function renderGrid(){
+  const list=af==='all'?P:P.filter(p=>p.type===af||p.cat===af);
+  document.getElementById('grid').innerHTML=list.map(p=>{
+    const s=sel.includes(p.id);
+    return `<div class="card${s?' sel':''}" id="c${p.id}">
+      <div class="chk">✓</div>
+      <div class="card-img">${p.e}</div>
+      <div class="card-body">
+        <span class="badge ${bCls(p.type)}">${bLbl(p.type)}</span>
+        <p class="card-name">${p.name}</p>
+        <p class="card-brand">${p.brand}</p>
+        <p class="card-price">${pStr(p.price)}</p>
+        <p class="card-desc">${p.desc}</p>
+        <button class="sel-btn${s?' on':''}" onclick="tog(${p.id})">${s?'✓ Selected':'Add to compare'}</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function bar(v,c){
+  return `<div class="bar-w">
+    <div class="bar-bg"><div class="bar-fill" style="width:${v}%;background:${c}"></div></div>
+    <span style="font-size:10px;color:#6b5e42;min-width:26px">${v}%</span>
+  </div>`;
+}
+
+function renderTbl(){
+  const hint=document.getElementById('hint');
+  const wrap=document.getElementById('tblWrap');
+  if(sel.length<2){
+    hint.textContent=sel.length===0
+      ?'Select 2 or 3 pieces above to begin comparing'
+      :'1 more piece needed to start comparison';
+    wrap.innerHTML=`<div class="empty">
+      <div class="empty-ico">⚖</div>
+      <p>${sel.length===0?'No items selected yet':'1 item selected — add 1 more'}</p>
+    </div>`;
+    return;
+  }
+  hint.textContent=`${sel.length} pieces being compared`;
+  const items=sel.map(id=>P.find(p=>p.id===id));
+  const cols=items.map(p=>`<th>
+    <div style="font-size:20px;margin-bottom:4px">${p.e}</div>
+    ${p.name}
+    <div style="font-size:10px;color:#6b5e42;font-weight:400;margin-top:2px;letter-spacing:0.5px">${p.brand}</div>
+  </th>`).join('');
+  const rows=[
+    ['Type',        items.map(p=>`<span class="badge ${bCls(p.type)}">${bLbl(p.type)}</span>`)],
+    ['Price',       items.map(p=>`<span class="hl">${pStr(p.price)}</span>`)],
+    ['Stone',       items.map(p=>p.stone)],
+    ['Metal',       items.map(p=>p.metal)],
+    ['Longevity',   items.map(p=>{const b=Math.max(...items.map(x=>x.long));return p.long===b?`<b style="color:#C9A84C">${p.long} yrs</b><span class="win">Best</span>`:`${p.long} yrs`})],
+    ['Weight',      items.map(p=>p.wt)],
+    ['Best for',    items.map(p=>p.occ)],
+    ['Skin safety', items.map(p=>p.skin)],
+    ['Shine',       items.map(p=>bar(p.shine,'#C9A84C'))],
+    ['Durability',  items.map(p=>bar(p.dur,'#639922'))],
+    ['Value',       items.map(p=>bar(p.val,'#378ADD'))],
+  ];
+  wrap.innerHTML=`<table class="ctbl">
+    <thead><tr><th class="ac"></th>${cols}</tr></thead>
+    <tbody>${rows.map(([l,vs])=>`<tr><td class="ac">${l}</td>${vs.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody>
+  </table>`;
+}
+
+function tog(id){
+  if(sel.includes(id)){
+    sel=sel.filter(s=>s!==id);
+  } else {
+    if(sel.length>=3){alert('Maximum 3 items compare kiye ja sakte hain.');return;}
+    sel.push(id);
+  }
+  renderGrid();
+  renderTbl();
+}
+
+document.getElementById('fb').addEventListener('click',e=>{
+  if(!e.target.matches('.fb'))return;
+  af=e.target.dataset.k;
+  renderFB();
+  renderGrid();
+});
+
+renderFB();
+renderGrid();
+renderTbl();
+</script>
+</body>
+</html>
